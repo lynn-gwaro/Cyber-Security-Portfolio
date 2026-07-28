@@ -1,4 +1,4 @@
-# Cybersecurity Portfolio - Marley Wambui
+# Cybersecurity Portfolio - Lynn Cynthia
 
 Welcome to my cybersecurity project portfolio.
 
